@@ -1,0 +1,44 @@
+======================================================================
+RINGKASAN ANALISIS STATISTIK (TUBES PROBABILITAS & STATISTIKA)
+======================================================================
+Jumlah Sampel (n)         : 100
+Rentang Usia              : 18 - 30 tahun (rata-rata = 24,90)
+Komposisi Gender          : Laki-laki = 43, Perempuan = 57
+
+--- 1. Statistik Deskriptif & Jumlah Kuadrat ---
+Sum X  = 907,65 | Sum Y  = 694,79
+Sum X2 = 8767,8991 | Sum Y2 = 4903,5233 | Sum XY = 6213,2325
+Sxx    = 529,6139 | Syy    = 76,1919 | Sxy    = -93,0289
+Screen Time (X) : mean=9,0765, med=9,2150, var=5,3496, sd=2,3129, min=2,44, max=14,02
+Durasi Tidur (Y): mean=6,9479, med=6,9750, var=0,7696, sd=0,8773, se=0,0877, min=4,64, max=9,20
+
+--- 2. Interval Kepercayaan Durasi Tidur (Y) ---
+CI 90% Mean (t_kritis=1,6604, galat=0,1457): [6,8022 ; 7,0936]
+CI 90% Variansi (chi2=[77,0463 ; 123,2252]): [0,6183 ; 0,9889]
+CI 95% Mean (t_kritis=1,9842, galat=0,1741): [6,7738 ; 7,1220]
+CI 95% Variansi (chi2=[73,3611 ; 128,4220]): [0,5933 ; 1,0386]
+
+--- 3. Uji Hipotesis Rata-rata Durasi Tidur (df = 99) ---
+t_kritis 1-arah (90%): 1,2902
+t_kritis 1-arah (95%): 1,6604
+t_kritis 1-arah (99%): 2,3646
+H0: mu_Y = 6,5 -> t_hitung = 5,1056, p_value (2-arah) = 0,000002
+H0: mu_Y = 6,8 -> t_hitung = 1,6859, p_value (2-arah) = 0,094965
+H0: mu_Y = 7,0 -> t_hitung = -0,5939, p_value (2-arah) = 0,553945
+H0: mu_Y = 7,5 -> t_hitung = -6,2933, p_value (2-arah) = 0,000000
+
+--- 4. Uji F Variansi Durasi Tidur (Split Median X = 9,2150) ---
+Kelompok Screen Time <= Median (n1=50): mean=7,2672, var=0,6949, sd=0,8336
+Kelompok Screen Time >  Median (n2=50): mean=6,6286, var=0,6519, sd=0,8074
+F_hitung = 1,0659
+F_kritis(49, 49) alpha=0,05 (1-arah) = 1,6073, alpha=0,01 (1-arah) = 1,9626
+
+--- 5. Korelasi dan Regresi Linier Sederhana (X -> Y) ---
+Persamaan Regresi : Y_hat = 8,5422 + (-0,1757)X
+Korelasi (r)      : -0,4631
+Determinasi (R^2) : 0,2145 (21,45%)
+SSE = 59,8509, Se = 0,7815, Sb = 0,0340
+t_hitung regresi  : -5,1727 (t_kritis 2-arah alpha=0,05 = 1,9845)
+Prediksi X=10 jam : 6,7857 jam
+Prediksi X=16 jam : 5,7318 jam
+Prediksi X=18 jam : 5,3804 jam
